@@ -1,3 +1,4 @@
 # aman-demo
-This is my first repository
-author-amanyadav
+This is my first  Git Repository.
+<br>
+Author-Amanyadav
